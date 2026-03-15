@@ -1,0 +1,7 @@
+def create_product(reqest):
+
+
+def update_product(reqest):
+
+
+def delete_product(reqest):
